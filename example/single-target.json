@@ -15,8 +15,8 @@
     }
   },
   "device": "NVIDIA L4, 620.70.10",
-  "driver_commit": "517ff685ec515825b03ed5e570f55513fc4a7520",
+  "driver_commit": "33f3e5dedf9bc9ff671815dabc87cd544e919532",
   "layers": false,
-  "driver_source_tree": "581e03dd1543335163bfcbc03db3930cb9879e1c",
+  "driver_source_tree": "ad2cd2e11f3c6e0a469971c33883308ef79ed7b6",
   "wgsl": "1a6e04752efe7e0ff2b1318803cc6cb73847bfb057fc3e9260a23694489b299d"
 }

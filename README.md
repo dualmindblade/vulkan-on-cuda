@@ -31,7 +31,7 @@ VK_DRIVER_FILES="$(find /usr/share/vulkan/icd.d -name 'lvp*.json' -print -quit)"
 
 ## Render through CUDA
 
-Use [cudavk at 517ff68](https://github.com/dualmindblade/cudavk/commit/517ff685ec515825b03ed5e570f55513fc4a7520). That revision supports both render targets. The unmodified upstream driver lost its device in a single-target trial with this shader. The demo checks the adapter before submitting work.
+Use [cudavk at 33f3e5d](https://github.com/dualmindblade/cudavk/commit/33f3e5dedf9bc9ff671815dabc87cd544e919532). That revision supports both render targets. The unmodified upstream driver lost its device in a single-target trial with this shader. The demo checks the adapter before submitting work.
 
 ### On a Linux machine with CUDA
 
@@ -40,7 +40,7 @@ Follow the [driver build guide](https://github.com/dualmindblade/cudavk/blob/cud
 ```bash
 git init cudavk
 cd cudavk
-git fetch --depth 1 https://github.com/dualmindblade/cudavk.git 517ff685ec515825b03ed5e570f55513fc4a7520
+git fetch --depth 1 https://github.com/dualmindblade/cudavk.git 33f3e5dedf9bc9ff671815dabc87cd544e919532
 git checkout --detach FETCH_HEAD
 ```
 

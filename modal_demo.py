@@ -5,8 +5,8 @@ from pathlib import Path
 
 import modal
 
-DRIVER = "517ff685ec515825b03ed5e570f55513fc4a7520"
-SOURCE_TREE = "581e03dd1543335163bfcbc03db3930cb9879e1c"
+DRIVER = "33f3e5dedf9bc9ff671815dabc87cd544e919532"
+SOURCE_TREE = "ad2cd2e11f3c6e0a469971c33883308ef79ed7b6"
 CUDA = "/usr/local/cuda-12.8/targets/x86_64-linux"
 ROOT = Path(__file__).resolve().parent
 app = modal.App("vulkan-on-cuda-demo")
