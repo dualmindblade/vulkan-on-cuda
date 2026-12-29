@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+out/
+*.patch
+*.diff
+.env
+.env.*
+*.pem
+cudavk/

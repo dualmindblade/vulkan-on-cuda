@@ -1,0 +1,12 @@
+{
+  "vendor": "?",
+  "architecture": "",
+  "device": "cudavk (NVIDIA L4)",
+  "description": "?",
+  "stackgroup_min_size": 4,
+  "stackgroup_max_size": 128,
+  "vendor_id": 4318,
+  "device_id": 0,
+  "adapter_type": "DiscreteGPU",
+  "backend_type": "Vulkan"
+}

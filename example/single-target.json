@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "frames": {
+    "color.png": {
+      "differing_pixels": 3,
+      "mean_abs_rgb": 1.9290123456790124e-06,
+      "max_channel": 1,
+      "fraction_over_4": 0.0,
+      "worst_tile_mean": 0.0013020833333333333,
+      "passed": true,
+      "sha256": {
+        "cpu": "8f161a7fd80b104e13f51e09b141da6d42a85828ee1740db28619dc86a8afcf0",
+        "cuda": "8d0424dd28356491ae73e065411fe720ace992cfaab107842d647f30e7454b67"
+      }
+    }
+  },
+  "device": "NVIDIA L4, 620.70.10",
+  "driver_commit": "517ff685ec515825b03ed5e570f55513fc4a7520",
+  "layers": false,
+  "driver_source_tree": "581e03dd1543335163bfcbc03db3930cb9879e1c",
+  "wgsl": "1a6e04752efe7e0ff2b1318803cc6cb73847bfb057fc3e9260a23694489b299d"
+}
